@@ -1,0 +1,5 @@
+Como no pude estar presente toda la anterior clase lo que más se me complicó fueron las excepciones, más que nada
+el entender cuando y porque colocar cada una, tambien me costo entner como funciona y que hace cada una, el también como
+organizarlas en las carpetas, creo que al final, y bueno espero a ver reduelto eso, pero eso fue lo que más se me complico
+ya que no es un tema que manejo bien :(
+
